@@ -1,0 +1,15 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "defrost",
+      "compilerPath": "/usr/bin/aarch64-linux-gnu-gcc",
+      "intelliSenseMode": "linux-gcc-arm64",
+      "cStandard": "gnu11",
+      "includePath": [
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/third_party/bme280"
+      ]
+    }
+  ]
+}

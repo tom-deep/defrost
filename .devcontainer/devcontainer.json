@@ -1,0 +1,13 @@
+{
+  "name": "pi-sensor",
+  "image": "mcr.microsoft.com/devcontainers/rust:1-bookworm",
+  "containerEnv": {
+    "CARGO_TARGET_AARCH64_UNKNOWN_LINUX_GNU_LINKER": "aarch64-linux-gnu-gcc"
+  },
+  "postCreateCommand": "rustup target add aarch64-unknown-linux-gnu && sudo apt-get update && sudo apt-get install -y gcc-aarch64-linux-gnu",
+  "customizations": {
+    "vscode": {
+      "extensions": ["rust-lang.rust-analyzer", "ms-vscode.cpptools"]
+    }
+  }
+}
